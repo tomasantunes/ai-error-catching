@@ -1,0 +1,22 @@
+{
+  "name": "express-ai-error-reporter",
+  "version": "0.1.0",
+  "description": "An Express plugin that emails you whenever an exception occurs, with an AI analysis of the error and a screenshot of the page.",
+  "main": "src/index.js",
+  "files": ["src", "env.base"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test test/reporter.test.js",
+    "example": "node example/server.js"
+  },
+  "peerDependencies": { "express": "^4.18.0 || ^5.0.0" },
+  "dependencies": {
+    "nodemailer": "^7.0.0",
+    "puppeteer": "^24.0.0"
+  },
+  "devDependencies": {
+    "dotenv": "^16.4.0",
+    "express": "^5.0.0"
+  },
+  "license": "MIT"
+}
